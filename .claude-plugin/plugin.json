@@ -16,6 +16,6 @@
     "redesign",
     "hosting"
   ],
-  "icon": "./assets/logo.png",
+  "icon": ".claude-plugin/icon.png",
   "privacyPolicy": "https://studio.creativejourney.com/privacy"
 }
