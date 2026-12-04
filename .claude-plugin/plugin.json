@@ -17,5 +17,9 @@
     "hosting"
   ],
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicy": "https://studio.creativejourney.com/privacy"
+  "privacyPolicy": "https://studio.creativejourney.com/privacy",
+  "repository": "https://github.com/creativejourneyconsulting/creative-journey-plugin",
+  "documentationUrl": "https://studio.creativejourney.com/help/connect",
+  "termsOfServiceUrl": "https://studio.creativejourney.com/terms",
+  "supportUrl": "https://creativejourney.com/#talk"
 }
