@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "creativejourney": {
+      "type": "http",
+      "url": "https://studio.creativejourney.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "creative-journey",
+  "displayName": "Creative Journey",
+  "version": "2.1.0",
+  "description": "The home for your website. Bring a site made anywhere, or have one made by describing your business. Creative Journey Studio hosts it, looks after it, and lets you change it just by saying what you want.",
+  "author": {
+    "name": "Creative Journey",
+    "url": "https://creativejourney.com"
+  },
+  "homepage": "https://creativejourney.com",
+  "license": "Proprietary",
+  "keywords": [
+    "website",
+    "small business",
+    "website builder",
+    "redesign",
+    "hosting"
+  ]
+}
