@@ -9,3 +9,16 @@ nothing goes live until you say publish. A real person, Mike, is there if you ne
 - Skills: build a website, redesign one, bring one you made, change your website, get a web address.
 - Privacy: https://studio.creativejourney.com/privacy · Terms: https://studio.creativejourney.com/terms
 - Support: https://creativejourney.com/#talk
+
+## What it sends, and where
+
+The plugin connects Claude to one remote server, Creative Journey Studio (`https://studio.creativejourney.com/mcp`),
+which you sign in to. Nothing runs on your computer.
+
+- **Sent to Creative Journey:** the website files Claude creates or changes for you (pages, styles, scripts, photos),
+  the name of the website, and a one-line note describing each change. Your email address identifies your account.
+- **Read from Creative Journey:** the list of your websites and the files of the website you ask about.
+- **Not sent:** the rest of your conversation, your contacts or messages, or any payment details. The plugin can't buy
+  anything or delete a website.
+- Creative Journey keeps the files so it can host your website. See the privacy policy:
+  https://studio.creativejourney.com/privacy

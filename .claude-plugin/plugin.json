@@ -15,5 +15,7 @@
     "website builder",
     "redesign",
     "hosting"
-  ]
+  ],
+  "icon": "./assets/logo.png",
+  "privacyPolicy": "https://studio.creativejourney.com/privacy"
 }
