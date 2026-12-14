@@ -1,7 +1,7 @@
 {
   "name": "creative-journey",
   "displayName": "Creative Journey",
-  "version": "2.1.2",
+  "version": "2.1.3",
   "description": "The home for your website. Bring a site made anywhere, or have one made by describing your business. Creative Journey Studio hosts it, looks after it, and lets you change it just by saying what you want.",
   "author": {
     "name": "Creative Journey",
@@ -16,7 +16,7 @@
     "redesign",
     "hosting"
   ],
-  "icon": "./icon.png",
+  "icon": ".claude-plugin/icon.png",
   "repository": "https://github.com/creativejourneyconsulting/creative-journey-plugin",
   "documentationUrl": "https://studio.creativejourney.com/help/connect",
   "termsOfServiceUrl": "https://studio.creativejourney.com/terms",
