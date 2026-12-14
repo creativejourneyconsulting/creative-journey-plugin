@@ -4,7 +4,7 @@ description: Look at or change a website the person has on Creative Journey (wor
 ---
 # Change a website they have
 
-1. Call `get_guide` with topic `changing` once and follow it.
+1. Read `guide-changing.md` (in this skill's folder) once and follow it.
 2. Find the site with `list_sites`; if it's unclear which one, ask. Then `get_site` for its pages, files and version.
 3. Use the lightest way that does the job:
    - a question ("what does my site say about hours?"): `read_files` with `as: "text"`, and change nothing;

@@ -4,7 +4,7 @@ description: Make a new website for a small business with Creative Journey. Use 
 ---
 # Build a website with Creative Journey
 
-1. Call `get_guide` with topic `making` first and follow every rule in it.
+1. Read `guide-making.md` (in this skill's folder) first and follow every rule in it.
 2. Ask about the business in one short message: its name; what it does and where; what makes it different; who its
    customers are; three words for how it should feel; which of phone, email, address and hours to show; and their
    photos (uploaded, or by address). If they already have a website, offer to start from it (see redesign-my-website).

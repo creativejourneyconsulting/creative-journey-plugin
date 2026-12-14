@@ -4,7 +4,7 @@ description: Redesign a business's existing website with Creative Journey, keepi
 ---
 # Redesign a current website
 
-1. Call `get_guide` with topic `making`.
+1. Read `guide-making.md` (in this skill's folder).
 2. If their website is already on Creative Journey (it's in `list_sites`): read it with `get_site` and `read_files`.
    Otherwise read it with `read_website`. Only the business's own site: if it isn't theirs, ask before reading it.
 3. Keep their words and facts (tighten, never invent) and use their own photos by address. Keep the same pages and
